@@ -16,7 +16,7 @@ Features
 **Paginated List:** To-do items are displayed in a paginated list, providing a smooth and organized browsing experience.
 
 ## View Detailed Information
-**Task Details:** Users can tap on any task to view detailed information, including the task title, description, due date, and status.
+**Task Details:** Users can tap on any task to view detailed information.
 ## Manage Tasks
 **Add Tasks:** Users can add new tasks by providing necessary details such as title, description, and due date.
 
